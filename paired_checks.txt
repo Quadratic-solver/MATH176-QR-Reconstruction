@@ -1,0 +1,4 @@
+100 to 200: losses, gains, losses with lower MSE: 26 8 15
+First-read successes through 100: 1990
+First-read successes missed at 200: 33
+Timing reduction (%): 78.1
